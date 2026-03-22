@@ -1,0 +1,17 @@
+<!-- LearnX App Router
+     Migrated from: src/App.tsx  (React Router + Context Providers)
+     Migrated to:   src/App.html (Vanilla JS routing via Flask server routes)
+
+ROUTING MAP (React Router → Flask/HTML pages):
+  /           → index.html        (LandingPage.tsx  → LandingPage.js)
+  /home       → StudentHome.html  (StudentHome.tsx  → StudentHome.js)
+  /dashboard  → MentorDashboard.html (MentorDashboard.tsx → MentorDashboard.js)
+  /course/:id → CourseView.html   (CourseView.tsx   → CourseView.js)
+
+CONTEXT REPLACEMENTS:
+  AuthProvider   → Auth module (src/hooks/useAuth.js) + localStorage
+  CourseProvider → Courses module (src/hooks/useCourses.js)
+  React Router   → Flask URL routing + window.location
+  useNavigate    → window.location.href
+  Link           → <a href="...">
+-->

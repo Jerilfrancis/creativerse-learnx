@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>LearnX — My Courses</title>
+  <link rel="stylesheet" href="/src/index.css"/>
+</head>
+<body>
+  <div id="navbar-root"></div>
+
+  <div class="student-home atmosphere-gradient">
+    <div class="home-inner">
+
+      <!-- Header -->
+      <header class="home-header">
+        <span class="home-tag">Dashboard</span>
+        <h1 class="home-title">
+          Welcome back, <br/>
+          <span id="user-name-display">there</span>! 👋
+        </h1>
+        <p class="home-subtitle">What would you like to master today? Explore our curated courses.</p>
+        <div class="home-deco"></div>
+      </header>
+
+      <!-- Search & Filters -->
+      <div class="search-filter-row">
+        <div class="search-box">
+          <div class="search-icon" id="search-icon-el"></div>
+          <input type="text" class="search-input" id="search-input" placeholder="Search for courses, mentors, or topics..."/>
+        </div>
+        <div class="filter-pills" id="filter-pills"></div>
+      </div>
+
+      <!-- Courses -->
+      <div id="courses-container"></div>
+    </div>
+  </div>
+
+  <div id="chatbot-root"></div>
+
+  <script src="/src/constants.js"></script>
+  <script src="/src/hooks/useAuth.js"></script>
+  <script src="/src/hooks/useCourses.js"></script>
+  <script src="/src/components/Navbar.js"></script>
+  <script src="/src/services/geminiService.js"></script>
+  <script src="/src/components/Chatbot.js"></script>
+  <script src="/src/pages/StudentHome.js"></script>
+</body>
+</html>

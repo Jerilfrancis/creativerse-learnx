@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+*.egg-info/
+
+# Environment
+.env
+
+# Uploads
+uploads/videos/*
+uploads/notes/*
+uploads/chunks/*
+
+# Node (legacy — no longer used)
+node_modules/
+package-lock.json
+dist/
+
+# OS
+.DS_Store
+Thumbs.db

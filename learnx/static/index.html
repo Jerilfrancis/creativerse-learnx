@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>LearnX — Master Your Future</title>
+  <link rel="stylesheet" href="/src/index.css"/>
+</head>
+<body>
+  <div id="navbar-root"></div>
+
+  <div id="app" class="atmosphere-gradient relative overflow-hidden min-h-screen">
+
+    <!-- HERO SECTION -->
+    <section class="hero-section">
+      <div class="hero-grid">
+        <div class="hero-left" style="animation:fadeInUp 0.8s ease forwards;">
+          <div class="hero-badge" id="hero-badge-el">
+            AI-Powered Learning Ecosystem
+          </div>
+          <h1 class="hero-title">
+            Master <br/>
+            <span class="hero-title-gradient">Your Future</span>
+          </h1>
+          <p class="hero-subtitle">
+            Join 10,000+ students in the world's most advanced learning platform.
+            Premium courses, AI tutoring, and real-world projects.
+          </p>
+          <div class="hero-buttons">
+            <button class="btn-primary" id="btn-start-learning">
+              Start Learning Now
+              <span style="width:20px;height:20px;display:inline-block;vertical-align:middle;"></span>
+            </button>
+            <button class="btn-secondary" id="btn-become-mentor">Become a Mentor</button>
+          </div>
+          <div class="hero-avatars">
+            <div class="avatars-stack">
+              <img src="https://i.pravatar.cc/100?u=1" alt="Student"/>
+              <img src="https://i.pravatar.cc/100?u=2" alt="Student"/>
+              <img src="https://i.pravatar.cc/100?u=3" alt="Student"/>
+              <img src="https://i.pravatar.cc/100?u=4" alt="Student"/>
+            </div>
+            <div class="avatar-text">
+              <p>10k+ Students</p>
+              <small>Already joined the revolution</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-image-col">
+          <div class="hero-image-container">
+            <img src="https://picsum.photos/seed/learn-hero/1000/1200" alt="Learning Hero" referrerpolicy="no-referrer"/>
+            <div class="hero-image-overlay"></div>
+            <div class="hero-floating-card">
+              <div class="hero-card-icon" id="hero-sparkle-icon"></div>
+              <div>
+                <div class="hero-card-title">AI Course Generator</div>
+                <div class="hero-card-sub">Create content in seconds</div>
+              </div>
+            </div>
+          </div>
+          <div class="hero-deco-1"></div>
+          <div class="hero-deco-2"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS SECTION -->
+    <section class="stats-section">
+      <div class="stats-grid">
+        <div class="stat-item"><div class="stat-value">12k+</div><div class="stat-label">Active Students</div></div>
+        <div class="stat-item"><div class="stat-value">450+</div><div class="stat-label">Expert Mentors</div></div>
+        <div class="stat-item"><div class="stat-value">1.2k+</div><div class="stat-label">Premium Courses</div></div>
+        <div class="stat-item"><div class="stat-value">98%</div><div class="stat-label">Success Rate</div></div>
+      </div>
+    </section>
+
+    <!-- FIELDS SECTION -->
+    <section class="fields-section">
+      <div class="section-header">
+        <span class="section-tag">Categories</span>
+        <h2 class="section-title">Explore Our Fields</h2>
+        <p class="section-subtitle">Choose from a wide range of industry-leading disciplines</p>
+      </div>
+      <div class="fields-grid" id="fields-grid" style="max-width:1280px;margin:0 auto;"></div>
+    </section>
+
+    <!-- FEATURES SECTION -->
+    <section class="features-section">
+      <div class="features-grid" style="max-width:1280px;margin:0 auto;">
+        <div class="features-image-wrap">
+          <div class="features-image-frame">
+            <img src="https://picsum.photos/seed/learn-features/1000/1200" alt="Features" referrerpolicy="no-referrer"/>
+          </div>
+          <div class="features-floating glass-dark" id="feat-float-card">
+            <div class="features-floating-icon" id="feat-zap-icon"></div>
+            <div class="features-floating-title">Real-time AI</div>
+            <div class="features-floating-desc">Our AI tutor analyzes your progress and provides personalized feedback instantly.</div>
+          </div>
+        </div>
+        <div class="features-content">
+          <span class="features-tag">The LearnX Edge</span>
+          <h2 class="features-title">Advanced tools for <br/><span>modern learners.</span></h2>
+          <div id="features-list"></div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- AUTH MODAL -->
+  <div class="modal-overlay hidden" id="auth-modal">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-box">
+      <button class="modal-close" id="modal-close" aria-label="Close"></button>
+      <div class="modal-header">
+        <div class="modal-logo" id="modal-logo-icon"></div>
+        <h2 class="modal-title" id="modal-title">Welcome</h2>
+        <p class="modal-subtitle">The future of learning starts here</p>
+      </div>
+      <div class="modal-error hidden" id="auth-error">
+        <div class="modal-error-dot"></div>
+        <span id="auth-error-text"></span>
+      </div>
+      <div class="role-tabs">
+        <button class="role-tab active" data-role="student" id="tab-student">Student</button>
+        <button class="role-tab" data-role="mentor" id="tab-mentor">Mentor</button>
+      </div>
+      <form id="auth-form">
+        <div class="form-group hidden" id="field-name">
+          <label class="form-label">Full Name</label>
+          <input type="text" class="form-input" id="input-name" placeholder="John Doe"/>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Email Address</label>
+          <input type="email" class="form-input" id="input-email" placeholder="name@example.com" required/>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Password</label>
+          <input type="password" class="form-input" id="input-password" placeholder="••••••••" required/>
+        </div>
+        <button type="submit" class="btn-blue" id="auth-submit-btn" style="margin-top:20px;">Sign In</button>
+      </form>
+      <div class="modal-toggle">
+        <button id="auth-toggle-mode">New here? Create Account</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Chatbot -->
+  <div id="chatbot-root"></div>
+
+  <script src="/src/constants.js"></script>
+  <script src="/src/hooks/useAuth.js"></script>
+  <script src="/src/hooks/useCourses.js"></script>
+  <script src="/src/components/Navbar.js"></script>
+  <script src="/src/services/geminiService.js"></script>
+  <script src="/src/components/Chatbot.js"></script>
+  <script src="/src/pages/LandingPage.js"></script>
+</body>
+</html>
